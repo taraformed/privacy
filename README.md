@@ -111,7 +111,4 @@ effective date. The full history of changes is in this repository's
 ## Contact
 
 Questions about this policy or your privacy can be sent to
-[tara@taraformed.com](mailto:tara@taraformed.com). General questions can also be raised by
-[opening an issue](https://github.com/taraformed/privacy/issues) in this
-repository; issues are public, so please don't include personal information
-in one.
+[tara@taraformed.com](mailto:tara@taraformed.com).
